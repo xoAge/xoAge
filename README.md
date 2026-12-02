@@ -15,7 +15,7 @@ Java backend-разработчик, ищу работу..
  
 | Проект | О чём | Ключевое |
 |---|---|---|
-| [**steam-tracker**](https://github.com/xoAge/steam-tracker) | Трекер скидок и онлайна Steam с детектором всплесков и уведомлениями | Spring Boot, PostgreSQL, Redis, Docker Compose |
+| [**steam-tracker**](https://github.com/xoAge/steam-tracker) | Трекер онлайна и скидок Steam: сбор по расписанию, всплески по z-score, алерты в Telegram | Spring Scheduler, Redis (лимиты, кэш, блокировки), PostgreSQL, retry и circuit breaker, z-score, Testcontainers, Docker Compose |
 | [**coffee-shop**](https://github.com/xoAge/coffee-shop) | Микросервисы кофейни: заказы и бариста общаются через события | Kafka, Transactional Outbox, идемпотентность, DLT, Testcontainers, CI с матрицей сервисов |
 | [**library-spring**](https://github.com/xoAge/library-spring) | REST API библиотеки: путь от чистого JDBC до Spring Boot и JPA | Spring Data JPA, PostgreSQL, пагинация, валидация, ProblemDetail, Swagger, Docker Compose, CI |
 | [**currency-rates**](https://github.com/xoAge/currency-rates) | Курсы валют ЦБ РФ и конвертация между любыми валютами | RestClient с таймаутами, антикоррупционный слой, кеш Caffeine, BigDecimal, MockRestServiceServer, Docker |
